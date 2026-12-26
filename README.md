@@ -15,9 +15,7 @@ Then open http://localhost:3000.
 
 - `lib/services.ts`: all service copy, used on the home page and the service pages
 - `lib/content.ts`, `lib/concepts.ts`, `lib/articles.ts`: menu, process, work and article copy
-- `app/globals.css`: colour schemes, type and layout. Set the scheme with `data-palette` in `app/layout.tsx`
+- `app/globals.css`: colours, type and layout
 - `components/views`: one file per page
 - `components/demos`: the working demos
 - `components/scene`: the 3D blocks. `formations.ts` holds the shapes, `Blocks.tsx` the shader
-
-`components/PaletteSwitch.tsx` is only there while the colours are being chosen.

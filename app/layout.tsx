@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/anybody/wdth.css";
 import "@fontsource-variable/hanken-grotesk/wght.css";
-import { PaletteSwitch } from "@/components/PaletteSwitch";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SmoothScroll } from "@/components/SmoothScroll";
@@ -21,7 +20,7 @@ export const viewport: Viewport = { themeColor: "#0f0d0d" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" data-palette="black">
+    <html lang="en">
       <body>
         <a href="#main" className="skip-link">
           Skip to content
@@ -30,7 +29,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteHeader />
         {children}
         <SiteFooter />
-        <PaletteSwitch />
       </body>
     </html>
   );

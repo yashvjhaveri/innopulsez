@@ -131,6 +131,7 @@ export function Blocks({
   const gl = useThree((s) => s.gl);
   const scene = useThree((s) => s.scene);
   const camera = useThree((s) => s.camera);
+  const invalidate = useThree((s) => s.invalidate);
 
   const { geometry, material, uniforms, texture } = useMemo(() => {
     const box = new RoundedBoxGeometry(1, 1, 1, 1, 0.1);
@@ -202,12 +203,13 @@ export function Blocks({
     const env = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
     scene.environment = env;
     scene.environmentIntensity = palette.ambient;
+    invalidate();
     return () => {
       scene.environment = null;
       env.dispose();
       pmrem.dispose();
     };
-  }, [gl, palette, scene]);
+  }, [gl, invalidate, palette, scene]);
 
   useEffect(
     () => () => {

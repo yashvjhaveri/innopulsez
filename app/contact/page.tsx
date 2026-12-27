@@ -1,10 +1,11 @@
-import type { Metadata } from "next";
 import { ContactView } from "@/components/views/ContactView";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata = pageMeta({
   title: "Contact",
   description: "Tell Innopulsez about the problem you want solved.",
-};
+  path: "/contact",
+});
 
 export default function Page() {
   return (

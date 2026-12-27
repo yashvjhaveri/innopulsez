@@ -4,16 +4,12 @@ import "@fontsource-variable/hanken-grotesk/wght.css";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SmoothScroll } from "@/components/SmoothScroll";
+import { siteName, siteUrl } from "@/lib/seo";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://innopulsez.xyz"),
-  title: {
-    default: "Innopulsez | Software, ERPs, automation, web and apps",
-    template: "%s | Innopulsez",
-  },
-  description:
-    "Innopulsez designs and builds custom software, ERP systems, automation pipelines, dashboards, websites, apps and AI agents.",
+  metadataBase: new URL(siteUrl),
+  title: { default: siteName, template: `%s | ${siteName}` },
 };
 
 export const viewport: Viewport = { themeColor: "#0f0d0d" };

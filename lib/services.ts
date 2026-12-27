@@ -1,6 +1,8 @@
 export type Service = {
   slug: string;
   name: string;
+  // Shown in the browser tab and in search results.
+  searchTitle: string;
   short: string;
   // Which block formation draws this service.
   shape: number;
@@ -23,6 +25,7 @@ export const services: Service[] = [
   {
     slug: "custom-software",
     name: "Custom software",
+    searchTitle: "Custom software development",
     short: "Software",
     shape: 1,
     line: "Tools shaped around the way your team already works, for the jobs no off-the-shelf product quite fits.",
@@ -66,6 +69,7 @@ export const services: Service[] = [
   {
     slug: "automation-pipelines",
     name: "Automation pipelines",
+    searchTitle: "Business automation and data pipelines",
     short: "Automation",
     shape: 2,
     line: "Repeat work handed to software, from the first trigger to the final record, with a person involved only where judgement is needed.",
@@ -109,6 +113,7 @@ export const services: Service[] = [
   {
     slug: "business-dashboards",
     name: "Business dashboards",
+    searchTitle: "Business dashboards and reporting",
     short: "Dashboards",
     shape: 3,
     line: "Live numbers from every system you pay for, on one screen, built around the decisions you make each week.",
@@ -152,6 +157,7 @@ export const services: Service[] = [
   {
     slug: "erp-systems",
     name: "ERP systems",
+    searchTitle: "ERP systems and modules",
     short: "ERP",
     shape: 4,
     line: "Stock, purchasing, sales, people and accounts working from the same record, set up in stages your team can absorb.",
@@ -195,6 +201,7 @@ export const services: Service[] = [
   {
     slug: "web-engineering",
     name: "Web engineering",
+    searchTitle: "Website design and web engineering",
     short: "Web",
     shape: 5,
     line: "Company sites, shops and web apps that load fast, read well and are easy to find, with interaction that earns its place.",
@@ -238,6 +245,7 @@ export const services: Service[] = [
   {
     slug: "app-development",
     name: "App development",
+    searchTitle: "Mobile and web app development",
     short: "Apps",
     shape: 6,
     line: "Phone apps for customers and field teams, connected to the systems your office uses and dependable when the signal is not.",
@@ -281,6 +289,7 @@ export const services: Service[] = [
   {
     slug: "ai-agents",
     name: "AI agents",
+    searchTitle: "AI agents and chatbots for business",
     short: "AI agents",
     shape: 7,
     line: "Chat and voice assistants that answer from your own information, complete simple tasks and pass the rest to a person.",

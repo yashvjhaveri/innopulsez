@@ -1,10 +1,11 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/anybody/wdth.css";
 import "@fontsource-variable/hanken-grotesk/wght.css";
+import { JsonLd } from "@/components/JsonLd";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SmoothScroll } from "@/components/SmoothScroll";
-import { siteName, siteUrl } from "@/lib/seo";
+import { companyData, siteName, siteUrl } from "@/lib/seo";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -25,6 +26,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteHeader />
         {children}
         <SiteFooter />
+        <JsonLd data={companyData} />
       </body>
     </html>
   );

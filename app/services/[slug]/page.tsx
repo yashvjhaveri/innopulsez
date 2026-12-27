@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { JsonLd } from "@/components/JsonLd";
 import { ServiceView } from "@/components/views/ServiceView";
-import { pageMeta } from "@/lib/seo";
+import { pageMeta, serviceData } from "@/lib/seo";
 import { findService, services } from "@/lib/services";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -24,6 +25,7 @@ export default async function Page({ params }: Props) {
   return (
     <main id="main">
       <ServiceView service={service} />
+      <JsonLd data={serviceData(service)} />
     </main>
   );
 }

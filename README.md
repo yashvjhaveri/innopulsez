@@ -15,6 +15,8 @@ Then open http://localhost:3000.
 
 - `lib/services.ts`: all service copy, used on the home page and the service pages
 - `lib/content.ts`, `lib/concepts.ts`, `lib/articles.ts`: menu, process, work and article copy
+- `lib/seo.ts`: page titles for search, sharing previews and company facts. The preview pictures are in `public/share`
+- `next.config.ts`: redirects from the old WordPress addresses
 - `app/globals.css`: colours, type and layout
 - `components/views`: one file per page
 - `components/demos`: the working demos

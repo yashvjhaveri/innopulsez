@@ -1,5 +1,5 @@
 import { Suspense } from "react";
-import { ContactForm } from "@/components/ContactForm";
+import { ContactForm, ContactFormFromLink } from "@/components/ContactForm";
 import { address, contactEmail } from "@/lib/content";
 
 export function ContactView() {
@@ -29,8 +29,8 @@ export function ContactView() {
           ))}
         </address>
       </div>
-      <Suspense>
-        <ContactForm />
+      <Suspense fallback={<ContactForm />}>
+        <ContactFormFromLink />
       </Suspense>
     </section>
   );

@@ -7,9 +7,13 @@ import { services } from "@/lib/services";
 
 const timings = ["As soon as possible", "In the next few months", "Just exploring"];
 
-// There is no mail server yet, so the form writes the email and the visitor sends it.
-export function ContactForm() {
-  const asked = useSearchParams().get("service");
+// Ticks the service when the visitor comes from a service page.
+export function ContactFormFromLink() {
+  return <ContactForm asked={useSearchParams().get("service")} />;
+}
+
+// There is no mail server, so the form writes the email and the visitor sends it.
+export function ContactForm({ asked }: { asked?: string | null }) {
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [brief, setBrief] = useState("");
   const [copied, setCopied] = useState<"" | "yes" | "no">("");

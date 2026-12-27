@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 import { ContactForm } from "@/components/ContactForm";
-import { contactEmail } from "@/lib/content";
+import { address, contactEmail } from "@/lib/content";
 
 export function ContactView() {
   return (
@@ -22,6 +22,12 @@ export function ContactView() {
             {contactEmail}
           </a>
         </p>
+        <h2>Our office</h2>
+        <address>
+          {address.map((line) => (
+            <span key={line}>{line}</span>
+          ))}
+        </address>
       </div>
       <Suspense>
         <ContactForm />

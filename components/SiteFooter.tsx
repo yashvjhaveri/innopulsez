@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { contactEmail, navLinks } from "@/lib/content";
+import { address, contactEmail, navLinks } from "@/lib/content";
 import { services } from "@/lib/services";
 import { Wordmark } from "./PulseMark";
 
@@ -13,6 +13,11 @@ export function SiteFooter() {
           <a href={`mailto:${contactEmail}`} className="text-link">
             {contactEmail}
           </a>
+          <address>
+            {address.map((line) => (
+              <span key={line}>{line}</span>
+            ))}
+          </address>
         </div>
         <nav aria-label="Services">
           <h2>Services</h2>

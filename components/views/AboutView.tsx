@@ -14,8 +14,8 @@ export function AboutView() {
     <>
       <ShapeHero shape={0} title="We build the systems behind the business.">
         <p>
-          Innopulsez is a technology company that takes on the whole job: working out what is needed, designing it, building
-          it and keeping it running.
+          Innopulsez is a technology company based in the United States. We take on the whole job: working out what is needed,
+          designing it, building it and keeping it running.
         </p>
       </ShapeHero>
       <section className="band band-paper" aria-labelledby="story-title">
@@ -36,7 +36,25 @@ export function AboutView() {
           </div>
         </div>
       </section>
-      <section className="band" aria-labelledby="beliefs-title">
+      <section className="band" aria-labelledby="lead-title">
+        <div className="shell split">
+          <h2 id="lead-title">35+ years of combined experience.</h2>
+          <div className="stack">
+            <p className="lead">
+              That experience includes management and board roles, so we look at a project the way the people paying for it do.
+            </p>
+            <p>
+              We ask what a system is for, who has to live with it and what it needs to earn back before we talk about how to
+              build it. Business questions and technical ones belong in the same conversation.
+            </p>
+            <div className="leader">
+              <h3>Dr. Kamlesh Jhaveri</h3>
+              <p>Chief Executive Officer &amp; Managing Director</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section className="band band-paper" aria-labelledby="beliefs-title">
         <div className="shell">
           <h2 id="beliefs-title">How we like to work</h2>
           <dl className="builds builds-pair">
@@ -49,7 +67,7 @@ export function AboutView() {
           </dl>
         </div>
       </section>
-      <section className="band band-paper" aria-labelledby="fit-title">
+      <section className="band" aria-labelledby="fit-title">
         <div className="shell split">
           <h2 id="fit-title">Who we work best with.</h2>
           <div className="stack">

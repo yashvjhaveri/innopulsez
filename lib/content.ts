@@ -1,5 +1,7 @@
 export const contactEmail = "info@innopulsez.xyz";
 
+export const address = ["1812 Thomson Memorial Dr.", "Roanoke, VA 24019", "United States"];
+
 export const navLinks = [
   { href: "/services", label: "Services" },
   { href: "/work", label: "Work" },

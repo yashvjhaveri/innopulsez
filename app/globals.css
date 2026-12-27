@@ -1347,7 +1347,26 @@
     cursor: default;
   }
 
+  /* About */
+  .leader {
+    margin-top: 1rem;
+    padding-top: 1.5rem;
+    border-top: 2px solid var(--color-pulse);
+  }
+
+  .leader h3 {
+    font-size: clamp(1.6rem, 2.8vw, 2.3rem);
+  }
+
   /* Contact */
+  address {
+    font-style: normal;
+  }
+
+  address span {
+    display: block;
+  }
+
   .contact {
     display: grid;
     gap: 3.5rem 5rem;

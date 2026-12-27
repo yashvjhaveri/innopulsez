@@ -36,8 +36,8 @@
   --demo-ground: var(--color-ground);
   --demo-text: var(--color-text);
   --demo-raise: var(--color-raise);
-  --font-display: "Anybody Variable", "Arial Black", system-ui, sans-serif;
-  --font-body: "Hanken Grotesk Variable", system-ui, sans-serif;
+  --font-display: var(--font-anybody), system-ui, sans-serif;
+  --font-body: var(--font-hanken), system-ui, sans-serif;
   --shell: 82rem;
   --gutter: clamp(1.25rem, 4vw, 3.5rem);
   --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
